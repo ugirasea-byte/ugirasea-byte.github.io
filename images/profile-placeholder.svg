@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="540" viewBox="0 0 480 540">
+<defs><pattern id="p" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#a7c4d9" stroke-opacity=".13"/></pattern><linearGradient id="g" x2="1" y2="1"><stop stop-color="#254b69"/><stop offset="1" stop-color="#122a43"/></linearGradient></defs>
+<rect width="480" height="540" fill="url(#g)"/><rect width="480" height="540" fill="url(#p)"/>
+<circle cx="240" cy="225" r="141" fill="none" stroke="#dcb56a" stroke-opacity=".4" stroke-width="1.2"/><circle cx="240" cy="225" r="113" fill="#16344e" stroke="#dcb56a" stroke-width="1.5"/><text x="240" y="258" font-family="Georgia,serif" font-size="103" fill="#e8c37b" text-anchor="middle" letter-spacing="-8">AU</text>
+<path d="M46 45h35M46 45v35M434 45h-35M434 45v35" stroke="#e8c37b" stroke-width="3" fill="none"/><text x="240" y="390" fill="#dce7ed" font-family="Arial,sans-serif" font-size="15" text-anchor="middle" letter-spacing="3">PHOTO PLACEHOLDER</text></svg>
